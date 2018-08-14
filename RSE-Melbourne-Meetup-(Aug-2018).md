@@ -4,7 +4,7 @@ This page holds the various topics we discussed at the RSE Melbourne meetup. Goa
 
 # How can we get more funding for RSEs?
 
-# How can we sell the benefits (opportunity costs) of supporting RSEs?
+# What are the benefits (opportunity costs) of supporting RSEs?
 
 # How well do academic specialists-type roles fit with RSEs?
 
