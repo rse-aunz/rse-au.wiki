@@ -10,7 +10,7 @@ This page holds the various topics we discussed at the RSE Melbourne meetup. Goa
 
 # What should be the KPIs for RSEs?
 
-# Are software papers the solution?
+# Are software papers the solution for measuring RSE productivity?
 
 # Should training researchers be part of the RSE job description? 
 
